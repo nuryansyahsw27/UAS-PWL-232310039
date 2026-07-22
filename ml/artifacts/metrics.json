@@ -1,0 +1,18 @@
+{
+    "model": "RandomForestClassifier",
+    "accuracy": 0.9996009577015164,
+    "train_samples": 10020,
+    "test_samples": 2506,
+    "features": [
+        "cpu_usage",
+        "memory_usage",
+        "disk_usage",
+        "network_usage",
+        "load_usage"
+    ],
+    "class_distribution": {
+        "NORMAL": 6814,
+        "CRITICAL": 3755,
+        "WARNING": 1957
+    }
+}
